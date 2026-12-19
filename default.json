@@ -13,7 +13,7 @@
   "labels": ["dependencies", "renovate"],
   "osvVulnerabilityAlerts": true,
   "automergeStrategy": "squash",
-  "dependencyDashboard": true,
+  "dependencyDashboard": { "enabled": true },
   "branchConcurrentLimit": 0,
   "lockFileMaintenance": {
     "enabled": true,
