@@ -190,7 +190,7 @@ importers:
         version: 3.10.3
       renovate:
         specifier: ^45.0.0
-        version: 45.56.4(supports-color@7.2.0)(typanion@3.14.0)
+        version: 45.57.0(supports-color@7.2.0)(typanion@3.14.0)
 
 packages:
 
@@ -326,15 +326,6 @@ packages:
 
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
-
-  '@containerbase/base@15.1.59':
-    resolution: {integrity: sha512-/E3T3cCIA1u6ZQ6pnmH7D2ZfNx2hNCze/8HqPpyeVcC5owVJnwssY9/joozbMZscG3eVY4mbAMCyySHTt876dw==}
-    engines: {node: '>=24.10.0'}
-    peerDependencies:
-      zod: ^4.0.0
-    peerDependenciesMeta:
-      zod:
-        optional: true
 
   '@containerbase/base@15.1.63':
     resolution: {integrity: sha512-wOjylq4hIcrp5NWa2CN4ir7cDFG0br5tjryIoxXcL1C5phW2CYjdaanRxgwz3TXQ1iXMmEi18xz0oCferQKzpw==}
@@ -2062,8 +2053,8 @@ packages:
   remark@15.0.1:
     resolution: {integrity: sha512-Eht5w30ruCXgFmxVUSlNWQ9iiimq07URKeFS3hNc8cUWy1llX4KDWfyEDZRycMc+znsN9Ux5/tJ/BFdgdOwA3A==}
 
-  renovate@45.56.4:
-    resolution: {integrity: sha512-f6qpGMIkBONo5IDf6YiRhp4cuvhuwu2C4/RT5G2dDoVSL/r39LtZWg45TbDJJRre2cnH1PD3z4WReyoQyjc5vw==}
+  renovate@45.57.0:
+    resolution: {integrity: sha512-uIqUtC6OJWSWpzfm6/j60/mSUVEfnLrdecnZaCOVDzuP8pfYZb1UZs0ZRLbsIexkupdWSvvg/CTxVXwVhgwbyw==}
     engines: {node: ^24.22.3 || ^26.13.1, pnpm: ^11.0.0}
     hasBin: true
 
@@ -2742,12 +2733,6 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.59(zod@4.6.7)':
-    dependencies:
-      semver: 7.8.6
-    optionalDependencies:
-      zod: 4.6.7
-
   '@containerbase/base@15.1.63(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
@@ -3075,7 +3060,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(supports-color@7.2.0)(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.59(zod@4.6.7)
+      '@containerbase/base': 15.1.63(zod@4.6.7)
       debug: 4.4.3(supports-color@7.2.0)
     transitivePeerDependencies:
       - supports-color
@@ -4722,7 +4707,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  renovate@45.56.4(supports-color@7.2.0)(typanion@3.14.0):
+  renovate@45.57.0(supports-color@7.2.0)(typanion@3.14.0):
     dependencies:
       '@aws-sdk/client-codecommit': 3.1176.0
       '@aws-sdk/client-ec2': 3.1176.0
